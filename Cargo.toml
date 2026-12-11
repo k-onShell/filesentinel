@@ -1,0 +1,15 @@
+[package]
+name = "filesentinel"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.74"
+license = "MIT"
+description = "File integrity monitor with authenticated baselines"
+
+[dependencies]
+hmac = "0.12"
+sha2 = "0.10"
+walkdir = "2"
+
+[lints.rust]
+unsafe_code = "forbid"
